@@ -159,8 +159,8 @@ int main()
             sprintf(str_umi, "%.1f%%", g_umidade_aht);
 
             ssd1306_draw_string(&ssd, "BMP280", 12, 22);
-            ssd1306_draw_string(&ssd, "AHT20", 76, 22);
-            ssd1306_line(&ssd, 63, 18, 63, 61, true);
+            ssd1306_draw_string(&ssd, "AHT10", 76, 22);
+            ssd1306_line(&ssd, 66, 18, 66, 61, true);
             ssd1306_draw_string(&ssd, str_tmp_bmp, 12, 36);
             ssd1306_draw_string(&ssd, str_press, 12, 48);
             ssd1306_draw_string(&ssd, str_tmp_aht, 76, 36);
@@ -182,8 +182,8 @@ int main()
 
         // if (g_enviar_dados_lora) {
         //     char pacote_lora[100];
-        //     snprintf(pacote_lora, sizeof(pacote_lora), "ID:Node1,Pkt:%d,T:%.1f,U:%.1f,P:%.1f",
-        //         packet_counter++, g_temp_media, g_umidade_aht, g_pressao_kpa * 10);
+        //     snprintf(pacote_lora, sizeof(pacote_lora), "%.1f %.1f %.1f %.1f",
+        //        g_temp_bmp, g_pressao_kpa * 10, g_temp_aht , g_umidade_aht,);
         //
         //     lora_send_packet(pacote_lora);
         // }
